@@ -10,7 +10,6 @@
 - 🎂 **Age:** 22 years old
 - 📚 **Major:** Software Engineering
 - 🏫 **Institution:** La Salle Bajío
-- 📅 **Semester:** 8th
 
 ### 🧠 Skills:
 
