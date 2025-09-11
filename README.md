@@ -1,7 +1,7 @@
 <div id="header" align="center">
     <img src="https://media1.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="200" />
     <h1 align="center">Hello, I'm Emiliano Perez Murillo 👋</h1>
-    <h3 align="center">Software Engineering Student at La Salle Bajío. Passionate about data structures and algorithms.</h3>
+    <h3 align="center">Software Engineering over 1 year of experience across two different companies.</h3>
 </div>
 ---
 
@@ -30,7 +30,7 @@ I am a passionate software engineering student with a focus on data structures, 
 ### Contact:
 
 - ✉️ Email: [emiperez.dev@gmail.com](mailto:emiperez.dev@gmail.com)
-- 💼 LinkedIn: [Emiliano Perez](https://www.linkedin.com/in/emiliano-p%C3%A9rez-247985219/)
+- 💼 LinkedIn: [Emiliano Perez](https://www.linkedin.com/in/emiliano-perez-247985219/)
 - 📦 GitHub: [EmilianoPerezDev](https://github.com/emiperezdev)
 
 
